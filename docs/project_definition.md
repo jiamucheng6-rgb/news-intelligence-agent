@@ -14,3 +14,10 @@
 - summary
 - why_it_matters
 - possible_impact
+
+## First Version Categories
+- AI
+- Business
+- Politics
+- Science
+- Security
