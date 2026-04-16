@@ -21,3 +21,19 @@
 - Politics
 - Science
 - Security
+
+## Output Format
+- title
+- category
+- summary
+- why_it_matters
+- possible_impact
+
+## News Source
+Use RSS feeds as the first-version news source.
+
+## First Version Workflow
+1. collect news
+2. classify news
+3. summarize news
+4. analyze impact
