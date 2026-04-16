@@ -1,0 +1,16 @@
+# News Intelligence Agent
+
+## 第一版目标
+基于 DeepAgent，自动处理最新新闻，完成分类、总结和影响分析。
+
+## 输入
+- title
+- content
+- source
+- published_at
+
+## 输出
+- category
+- summary
+- why_it_matters
+- possible_impact
