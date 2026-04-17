@@ -1,0 +1,47 @@
+[33mcommit 65991d90b6be98a643df5cfcdd4ef1977838a5da[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Jiamu Cheng <3386799661@qq.com>
+Date:   Thu Apr 16 15:56:27 2026 +1000
+
+    implement first version news collector
+
+ src/news_collector.py      | 40 [32m++++++++++++++++++++++++++++++++++++++++[m
+ src/test_news_collector.py | 15 [32m+++++++++++++++[m
+ 2 files changed, 55 insertions(+)
+
+[33mcommit 4871283b2d8334fbaae5608442f04fc8d3aa3f20[m
+Author: Jiamu Cheng <3386799661@qq.com>
+Date:   Thu Apr 16 15:18:00 2026 +1000
+
+    add result template
+
+ docs/project_definition.md | 18 [32m+++++++++++++++++[m[31m-[m
+ 1 file changed, 17 insertions(+), 1 deletion(-)
+
+[33mcommit 66ce2ade336a7b0068ca57c46b972e6f7bda22d0[m
+Author: Jiamu Cheng <3386799661@qq.com>
+Date:   Thu Apr 16 15:12:13 2026 +1000
+
+    add first version categories
+
+ docs/project_definition.md | 9 [32m++++++++[m[31m-[m
+ 1 file changed, 8 insertions(+), 1 deletion(-)
+
+[33mcommit d2138cfb4c3686310695923f1cae53771ecde179[m
+Author: Jiamu Cheng <3386799661@qq.com>
+Date:   Thu Apr 16 15:08:58 2026 +1000
+
+    add initial README
+
+ README.md | 27 [32m+++++++++++++++++++++++++++[m
+ 1 file changed, 27 insertions(+)
+
+[33mcommit a27a9f488f34783cfa5b40eeaa859333800c097e[m
+Author: Jiamu Cheng <3386799661@qq.com>
+Date:   Thu Apr 16 15:07:30 2026 +1000
+
+    init project structure and definition
+
+ .gitignore                 |  6 [32m++++++[m
+ README.md                  |  0
+ docs/project_definition.md | 16 [32m++++++++++++++++[m
+ 3 files changed, 22 insertions(+)
